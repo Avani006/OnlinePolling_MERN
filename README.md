@@ -38,7 +38,7 @@ online-polling-application
 ## Installation and Setup
 
 1. Clone the repository
-   git clone https://github.com/shivalireddy-dev/online-polling-application.git
+   git clone https://github.com/Avani006/online-polling-application.git
 
 2. Navigate to the project folder
    cd online-polling-application
@@ -70,4 +70,4 @@ npm start
 
 ## GitHub Profile
 
-https://github.com/shivalireddy-dev
+https://github.com/Avani006
